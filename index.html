@@ -30,22 +30,25 @@
   .btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.08)}
   .btn-sm{padding:9px 14px;font-size:.9rem;border-radius:10px}
   .btn svg{width:18px;height:18px;flex:none}
-  .hero{background:linear-gradient(180deg,#F0FDFA 0%,#F8FAFC 100%);color:var(--slate);padding:22px 0 40px;position:relative;overflow:hidden}
-  .hero::after{content:"";position:absolute;right:-140px;top:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(13,148,136,.18),transparent 70%)}
-  .hero-grid{display:grid;gap:22px;position:relative;z-index:1}
-  .hero-visual{margin:0;order:-1}
-  .hero-visual img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px;border:1px solid var(--line);box-shadow:0 24px 50px -24px rgba(15,23,42,.45)}
-  .trust{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #99F6E4;color:var(--teal-d);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:700;margin-bottom:14px;box-shadow:0 4px 12px -8px rgba(15,23,42,.3)}
+  .hero{background:linear-gradient(160deg,var(--slate) 0%,var(--slate2) 100%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(13,148,136,.45),transparent 70%)}
+  .hero-grid{display:grid;gap:36px;position:relative;z-index:1}
+  .trust{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:6px 14px;border-radius:999px;font-size:.85rem;font-weight:600;margin-bottom:20px}
   .trust .stars{color:var(--amber);letter-spacing:1px}
-  .hero h1{font-size:clamp(1.8rem,5.4vw,3rem);line-height:1.12;letter-spacing:-.02em;font-weight:800;color:var(--slate)}
-  .hero h1 span{color:var(--teal-d)}
-  .hero .sub{margin-top:14px;font-size:1.05rem;color:#475569;max-width:560px}
-  .hero-cta{display:flex;flex-direction:column;gap:12px;margin-top:22px}
-  .hero .btn-outline{color:var(--slate);border-color:#CBD5E1;background:#fff}
-  .hero .btn-outline:hover{border-color:var(--teal);background:#F0FDFA}
-  .hero-points{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;color:#334155;font-size:.92rem;font-weight:600}
+  h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.12;letter-spacing:-.02em;font-weight:800}
+  h1 span{color:#5EEAD4}
+  .sub{margin-top:16px;font-size:1.1rem;color:#CBD5E1;max-width:560px}
+  .hero-cta{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+  .hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:#CBD5E1;font-size:.92rem}
   .hero-points li{list-style:none;display:flex;align-items:center;gap:7px}
-  .hero-points svg{width:18px;height:18px;color:var(--teal)}
+  .hero-points svg{width:18px;height:18px;color:#5EEAD4}
+  .hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:26px;display:none}
+  .hero-card .big{font-size:3.4rem;font-weight:800;line-height:1}
+  .hero-card .stars{color:var(--amber);font-size:1.3rem;letter-spacing:3px;margin:6px 0}
+  .hero-card p{color:#CBD5E1}
+  .hero-card ul{margin-top:18px;display:grid;gap:10px}
+  .hero-card li{list-style:none;display:flex;gap:10px;align-items:center;color:#E2E8F0;font-weight:600}
+  .hero-card li svg{width:20px;height:20px;color:#5EEAD4;flex:none}
   section{padding:64px 0}
   .eyebrow{color:var(--teal-d);font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
   h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2;letter-spacing:-.015em;font-weight:800}
@@ -106,9 +109,8 @@
   }
   @media (min-width:900px){
     .nav-links{display:flex}
-    .hero{padding:44px 0 56px}
-    .hero-grid{grid-template-columns:1.1fr 1fr;align-items:center;gap:44px}
-    .hero-visual img{border-radius:24px}
+    .hero-grid{grid-template-columns:1.3fr .8fr;align-items:center}
+    .hero-card{display:block}
     .about-grid{grid-template-columns:1.2fr 1fr;align-items:center}
     .grid{grid-template-columns:repeat(3,1fr)}
     .rev-head{flex-direction:row;justify-content:space-between;align-items:center}
@@ -155,12 +157,6 @@
 <main id="top">
   <section class="hero">
     <div class="wrap hero-grid">
-      <figure class="hero-visual">
-        <picture>
-          <source srcset="hero-illustration.webp" type="image/webp">
-          <img src="hero-illustration.jpg" width="1152" height="864" fetchpriority="high" alt="Cartoon illustration of a friendly hauling crew member in a teal work shirt carrying an old couch to a box truck parked in front of a Spokane home, with moving boxes and yard brush nearby">
-        </picture>
-      </figure>
       <div>
         <div class="trust"><span class="stars">★★★★★</span> 5.0 ★ · 103 Five-Star Google Reviews · Spokane, WA</div>
         <h1>Spokane's 5-Star Junk Removal &amp; Hauling — <span>Fast, Clean, Hassle-Free</span></h1>
@@ -175,6 +171,16 @@
           <li><svg><use href="#i-check"/></svg> Clean sweep-up after every job</li>
         </ul>
       </div>
+      <aside class="hero-card" aria-label="Google rating">
+        <div class="big">5.0</div>
+        <div class="stars">★★★★★</div>
+        <p>Rated 5.0 stars across 103 Google reviews</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg> Locally based in Spokane</li>
+          <li><svg><use href="#i-check"/></svg> Residential &amp; commercial</li>
+          <li><svg><use href="#i-check"/></svg> Free, no-obligation quotes</li>
+        </ul>
+      </aside>
     </div>
   </section>
 
